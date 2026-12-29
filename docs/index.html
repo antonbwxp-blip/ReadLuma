@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ReadLuma — Free PDF &amp; EPUB reader with offline text-to-speech for Windows</title>
+<meta name="description" content="Listen to PDFs, EPUBs and articles with 28 English voices. Follow each word, adjust the reading speed and resume offline. Free, open source and built for Windows.">
+<link rel="canonical" href="https://antonbwxp-blip.github.io/ReadLuma/">
+<meta name="theme-color" content="#faf8f1">
+<link rel="icon" href="web/icon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ReadLuma — Your books, read aloud.">
+<meta property="og:description" content="Try three voices in your browser. Download the free, open-source Windows reader for PDFs, EPUBs and articles.">
+<meta property="og:url" content="https://antonbwxp-blip.github.io/ReadLuma/">
+<meta property="og:image" content="https://antonbwxp-blip.github.io/ReadLuma/reader.png">
+<meta property="og:image:alt" content="ReadLuma following the words of a book on Windows">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="web/site.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"ReadLuma","url":"https://antonbwxp-blip.github.io/ReadLuma/","image":"https://antonbwxp-blip.github.io/ReadLuma/reader.png","description":"A free PDF and EPUB reader with synchronized offline narration and word highlighting.","applicationCategory":"EducationalApplication","operatingSystem":"Windows 10 or 11 x64","softwareVersion":"1.0.0","downloadUrl":"https://github.com/antonbwxp-blip/ReadLuma/releases/latest/download/ReadLuma-Windows-x64.zip","license":"https://www.gnu.org/licenses/agpl-3.0.html","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+</script>
+<script defer src="web/demo.js"></script>
+<script defer src="web/player.js"></script>
+</head>
+<body>
+<header class="wrap">
+<a class="brand" href="https://antonbwxp-blip.github.io/ReadLuma/"><img src="web/icon.svg" alt="" width="38" height="38">ReadLuma</a>
+<nav aria-label="Main"><a href="#reader">The reader</a><a href="#start">Get started</a><a href="#faq">FAQ</a><a class="github" href="https://github.com/antonbwxp-blip/ReadLuma">GitHub <span aria-hidden="true">↗</span></a></nav>
+</header>
+<main>
+<section class="hero wrap">
+<div>
+<div class="kicker"><i></i> Free &amp; open source</div>
+<h1>Your books,<br><em>read aloud.</em></h1>
+<p class="lead">Listen to PDFs, EPUBs and articles as each word lights up. Choose from 28 English voices and keep reading offline on Windows.</p>
+<a class="cta" href="https://github.com/antonbwxp-blip/ReadLuma/releases/latest/download/ReadLuma-Windows-x64.zip"><svg width="19" height="19" viewBox="0 0 21 21" aria-hidden="true" fill="currentColor"><path d="M0 0h10v10H0zM11 0h10v10H11zM0 11h10v10H0zM11 11h10v10H11z"/></svg>Download for Windows</a>
+<div class="note">Windows 10 &amp; 11 · x64 · 104 MB ZIP</div>
+</div>
+<div id="listen" role="group" aria-label="Voice sample">
+<img class="lake" src="web/scene.svg" width="540" height="176" alt="">
+<div class="paper">
+<div class="kicker" id="status" role="status">Listen to a sample</div>
+<p id="words">At dawn, the mist lifted from the lake. For a moment, even the mountains seemed to float.</p>
+<audio controls preload="metadata" src="web/Bella.wav"></audio>
+<div class="player" hidden>
+<button id="play" aria-label="Play sample"><svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><path d="M7 4L21 12L7 20Z"/><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg></button>
+<input aria-label="Sample position" type="range" min="0" max="1000" value="0">
+<span id="time">0:00</span>
+</div>
+<div class="voices" hidden>
+<button aria-pressed="true" data-name="Bella"><span></span>Bella</button>
+<button aria-pressed="false" data-name="George"><span></span>George</button>
+<button aria-pressed="false" data-name="Emma"><span></span>Emma</button>
+</div>
+</div>
+</div>
+</section>
+<section class="tint" id="reader"><div class="wrap">
+<div class="sectionHead"><h2>Make the page yours.</h2>
+<div class="themes" role="group" aria-label="Reader preview theme"><button aria-pressed="true" data-theme="reader">Paper</button><button aria-pressed="false" data-theme="ink">Ink</button></div></div>
+<img id="preview" src="reader.png" alt="The ReadLuma reader with synchronized highlighting in the Paper theme" width="1810" height="984" loading="lazy">
+<div class="three">
+<div><h3>Start on any word</h3><p>Click a word to hear the passage. The page scrolls with the voice and remembers your place between sessions.</p></div>
+<div><h3>Find your narrator</h3><p>Switch voices while you read. Set the pace and choose how expressive each narrator sounds.</p></div>
+<div><h3>Keep the original layout</h3><p>Follow along on the PDF itself, or switch to flowing text and adjust the typeface, spacing and page color.</p></div>
+</div></div></section>
+<section id="start" class="wrap">
+<h2>From download to first chapter.</h2>
+<div class="three">
+<div><b>01</b><h3>Unpack the reader</h3><p><a href="https://github.com/antonbwxp-blip/ReadLuma/releases/latest/download/ReadLuma-Windows-x64.zip">Download the ZIP</a> and extract the whole folder somewhere you can save files. Open <strong>ReadLuma.exe</strong>. This portable build is unsigned. See the <a href="https://github.com/antonbwxp-blip/ReadLuma/releases/latest">release and checksums</a>.</p></div>
+<div><b>02</b><h3>Choose something to read</h3><p>Try the sample book or open <strong>Library</strong> and choose <strong>Add book</strong>. You can also save an article from a link or paste text into a new book.</p></div>
+<div><b>03</b><h3>Press play</h3><p>For narration, approve a one-time download of about 93 MB for Kokoro and your first voice. Each additional voice takes about half a megabyte.</p></div>
+</div></section>
+<section id="faq" class="wrap">
+<h2>Common questions</h2>
+<div>
+<details><summary>Is ReadLuma free?</summary><p>Yes. There’s no subscription or account. The reader is open source under the GNU AGPL v3 or later. You can <a href="https://github.com/antonbwxp-blip/ReadLuma">explore the code on GitHub</a>.</p></details>
+<details><summary>Can I listen offline?</summary><p>Yes. Once you have the model and a voice, speech is generated on your computer as you read. You can open local books without a connection. Importing a web link or downloading more voices needs internet access.</p></details>
+<details><summary>Which files can I open?</summary><p>ReadLuma opens PDFs and EPUBs and imports text, HTML and Markdown. An optional calibre download adds DRM-free formats including MOBI, AZW3 and DOCX. English OCR helps with scanned pages. Complex layouts can affect reading order.</p></details>
+<details><summary>Where is my progress saved?</summary><p>The Data folder beside ReadLuma.exe holds your reading position, bookmarks, settings and saved articles. Back it up before upgrading. Keep your original book files too.</p></details>
+<details><summary>Does it work on a phone or Mac?</summary><p>The reader runs on 64-bit Windows 10 and 11. You can <a href="#listen">try the voice samples</a> here on your phone or Mac.</p></details>
+</div></section>
+</main>
+<footer class="wrap"><a class="brand" href="https://antonbwxp-blip.github.io/ReadLuma/"><img src="web/icon.svg" alt="" width="30" height="30">ReadLuma</a>
+<nav aria-label="Resources"><a href="https://github.com/antonbwxp-blip/ReadLuma#readme">Guide</a><a href="https://github.com/antonbwxp-blip/ReadLuma/issues">Report an issue</a><a href="https://github.com/antonbwxp-blip/ReadLuma/releases/latest">Releases</a></nav></footer>
+</body></html>
