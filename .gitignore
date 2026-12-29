@@ -1,0 +1,16 @@
+build/
+Data/
+.venv/
+.ruff_cache/
+__pycache__/
+*.py[cod]
+*.log
+*.exe
+*.zip
+runtime/
+converter/
+model/
+reading.json
+Library/
+Thumbs.db
+.DS_Store

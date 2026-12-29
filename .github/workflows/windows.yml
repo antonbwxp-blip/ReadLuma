@@ -1,0 +1,41 @@
+name: Build and test ReadLuma on Windows
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          architecture: x64
+      - name: Prepare Windows distribution
+        run: python build.py --no-zip
+      - name: Check the packaged app in a fresh profile without downloads
+        run: python tests.py build/ReadLuma
+      - name: Archive and verify the Windows build
+        working-directory: build
+        shell: pwsh
+        run: |
+          7z a -tzip -mx=7 -mmt=4 ReadLuma-Windows-x64.zip ReadLuma
+          if ($LASTEXITCODE) { throw "Archive creation failed" }
+          7z t ReadLuma-Windows-x64.zip
+          if ($LASTEXITCODE) { throw "Archive check failed" }
+          $hash = (Get-FileHash ReadLuma-Windows-x64.zip -Algorithm SHA256).Hash.ToLowerInvariant()
+          "$hash  ReadLuma-Windows-x64.zip" | Set-Content SHA256SUMS.txt -Encoding ascii
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ReadLuma-Windows-x64
+          if-no-files-found: error
+          compression-level: 0
+          path: |
+            build/ReadLuma-Windows-x64.zip
+            build/SHA256SUMS.txt
+
