@@ -27,6 +27,7 @@ em{color:var(--green);font-weight:420}
 .cta{margin:35px 0 12px;gap:13px;background:var(--green);color:white;border-radius:12px;padding:16px 26px;font-weight:650;text-decoration:none;width:fit-content}
 .cta:hover,#play:hover{background:#0c473d}
 .note{font-size:14px;color:var(--dim);padding-left:6px}
+.options{margin-top:7px}
 #listen{border-radius:22px;background:#fffef9;box-shadow:var(--shadow);overflow:hidden;border:1px solid #e4e4da}
 .lake,#preview{width:100%;height:auto;display:block}
 .paper{padding:25px 32px 30px}

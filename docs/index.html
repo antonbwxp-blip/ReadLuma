@@ -17,7 +17,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="web/site.css">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication","name":"ReadLuma","url":"https://antonbwxp-blip.github.io/ReadLuma/","image":"https://antonbwxp-blip.github.io/ReadLuma/reader.png","description":"A free PDF and EPUB reader with synchronized offline narration and word highlighting.","applicationCategory":"EducationalApplication","operatingSystem":"Windows 10 or 11 x64","softwareVersion":"1.0.0","downloadUrl":"https://github.com/antonbwxp-blip/ReadLuma/releases/latest/download/ReadLuma-Windows-x64.zip","license":"https://www.gnu.org/licenses/agpl-3.0.html","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"ReadLuma","url":"https://antonbwxp-blip.github.io/ReadLuma/","image":"https://antonbwxp-blip.github.io/ReadLuma/reader.png","description":"A free PDF and EPUB reader with synchronized offline narration and word highlighting.","applicationCategory":"EducationalApplication","operatingSystem":"Windows 10 or 11 x64","softwareVersion":"1.0.1","downloadUrl":"https://github.com/antonbwxp-blip/ReadLuma/releases/latest/download/ReadLuma-Setup-x64.exe","license":"https://www.gnu.org/licenses/agpl-3.0.html","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
 </script>
 <script defer src="web/demo.js"></script>
 <script defer src="web/player.js"></script>
@@ -33,8 +33,9 @@
 <div class="kicker"><i></i> Free &amp; open source</div>
 <h1>Your books,<br><em>read aloud.</em></h1>
 <p class="lead">Listen to PDFs, EPUBs and articles as each word lights up. Choose from 28 English voices and keep reading offline on Windows.</p>
-<a class="cta" href="https://github.com/antonbwxp-blip/ReadLuma/releases/latest/download/ReadLuma-Windows-x64.zip"><svg width="19" height="19" viewBox="0 0 21 21" aria-hidden="true" fill="currentColor"><path d="M0 0h10v10H0zM11 0h10v10H11zM0 11h10v10H0zM11 11h10v10H11z"/></svg>Download for Windows</a>
-<div class="note">Windows 10 &amp; 11 · x64 · 104 MB ZIP</div>
+<a class="cta" href="https://github.com/antonbwxp-blip/ReadLuma/releases/latest/download/ReadLuma-Setup-x64.exe"><svg width="19" height="19" viewBox="0 0 21 21" aria-hidden="true" fill="currentColor"><path d="M0 0h10v10H0zM11 0h10v10H11zM0 11h10v10H0zM11 11h10v10H11z"/></svg>Download for Windows</a>
+<div class="note">Version 1.0.1 · Windows 10 &amp; 11 · x64 · 94 MB</div>
+<div class="note options"><a href="#start">Installation guide</a> &nbsp; · &nbsp; <a href="https://github.com/antonbwxp-blip/ReadLuma/releases/latest/download/ReadLuma-Windows-x64.zip">Portable ZIP</a></div>
 </div>
 <div id="listen" role="group" aria-label="Voice sample">
 <img class="lake" src="web/scene.svg" width="540" height="176" alt="">
@@ -67,14 +68,16 @@
 <section id="start" class="wrap">
 <h2>From download to first chapter.</h2>
 <div class="three">
-<div><b>01</b><h3>Unpack the reader</h3><p><a href="https://github.com/antonbwxp-blip/ReadLuma/releases/latest/download/ReadLuma-Windows-x64.zip">Download the ZIP</a> and extract the whole folder somewhere you can save files. Open <strong>ReadLuma.exe</strong>. This portable build is unsigned. See the <a href="https://github.com/antonbwxp-blip/ReadLuma/releases/latest">release and checksums</a>.</p></div>
-<div><b>02</b><h3>Choose something to read</h3><p>Try the sample book or open <strong>Library</strong> and choose <strong>Add book</strong>. You can also save an article from a link or paste text into a new book.</p></div>
-<div><b>03</b><h3>Press play</h3><p>For narration, approve a one-time download of about 93 MB for Kokoro and your first voice. Each additional voice takes about half a megabyte.</p></div>
+<div><b>01</b><h3>Install ReadLuma</h3><p><a href="https://github.com/antonbwxp-blip/ReadLuma/releases/latest/download/ReadLuma-Setup-x64.exe">Download the installer</a>, open it and choose <strong>Install</strong>. You can change the folder or add a desktop shortcut. This build is unsigned, so Windows may show a publisher warning. <a href="https://github.com/antonbwxp-blip/ReadLuma/releases/latest">Check the release and hashes</a>.</p></div>
+<div><b>02</b><h3>Open PDFs by default</h3><p>Want to double-click a PDF and start reading? Choose <strong>Set up PDFs</strong> on the last screen. In Windows Settings, select <strong>.pdf</strong>, choose <strong>ReadLuma</strong> and confirm. Or skip this step to keep your current default.</p></div>
+<div><b>03</b><h3>Press play</h3><p>Open a PDF or choose <strong>Library → Add book</strong>. To listen, approve a one-time download of about 93 MB for Kokoro and your first voice. Each additional voice takes about half a megabyte.</p></div>
 </div></section>
 <section id="faq" class="wrap">
 <h2>Common questions</h2>
 <div>
 <details><summary>Is ReadLuma free?</summary><p>Yes. There’s no subscription or account. The reader is open source under the GNU AGPL v3 or later. You can <a href="https://github.com/antonbwxp-blip/ReadLuma">explore the code on GitHub</a>.</p></details>
+<details><summary>How do I change the default PDF reader later?</summary><p>In ReadLuma, open the <strong>⋯</strong> menu and choose <strong>Default PDF reader → Open settings</strong>. In Windows 11, select <strong>.pdf</strong> on the ReadLuma page or search for it under Default apps. On Windows 10, choose default apps by file type and find <strong>.pdf</strong>. Pick ReadLuma and confirm.</p></details>
+<details><summary>Should I use the installer or the portable ZIP?</summary><p>The installer adds ReadLuma to your Start menu and the PDF Open with list. To run it without installing, extract the entire <a href="https://github.com/antonbwxp-blip/ReadLuma/releases/latest/download/ReadLuma-Windows-x64.zip">portable ZIP</a> and open <strong>ReadLuma.exe</strong>. If you already have a portable library, keep using the ZIP and preserve the Data folder. Setup creates a separate installation.</p></details>
 <details><summary>Can I listen offline?</summary><p>Yes. Once you have the model and a voice, speech is generated on your computer as you read. You can open local books without a connection. Importing a web link or downloading more voices needs internet access.</p></details>
 <details><summary>Which files can I open?</summary><p>ReadLuma opens PDFs and EPUBs and imports text, HTML and Markdown. An optional calibre download adds DRM-free formats including MOBI, AZW3 and DOCX. English OCR helps with scanned pages. Complex layouts can affect reading order.</p></details>
 <details><summary>Where is my progress saved?</summary><p>The Data folder beside ReadLuma.exe holds your reading position, bookmarks, settings and saved articles. Back it up before upgrading. Keep your original book files too.</p></details>
