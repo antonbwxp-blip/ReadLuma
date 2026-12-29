@@ -6,7 +6,7 @@ using System.Reflection;
 [assembly: AssemblyTitle("ReadLuma")]
 [assembly: AssemblyDescription("Live narration for your books")]
 [assembly: AssemblyProduct("ReadLuma")]
-[assembly: AssemblyVersion("1.0.0.0")]
+[assembly: AssemblyVersion("1.0.1.0")]
 
 internal static class ReadLuma {
     [STAThread]
@@ -15,7 +15,7 @@ internal static class ReadLuma {
         string py=Path.Combine(dir,@"runtime\pythonw.exe");
         try {
             if(!File.Exists(py)||!File.Exists(Path.Combine(dir,"reader.py")))
-                throw new FileNotFoundException("Extract the whole ReadLuma ZIP first. Keep the app folder beside ReadLuma.exe.");
+                throw new FileNotFoundException("ReadLuma is missing files. Run Setup again, or extract the entire portable ZIP.");
             string input = args.Length==0 ? "" : Path.GetFullPath(args[0]);
             if(input!="" && !File.Exists(input)) throw new FileNotFoundException("This book could not be found.");
             var start=new ProcessStartInfo(py, "-B reader.py" + (input=="" ? "" : " \""+input+"\""));

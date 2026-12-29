@@ -2,7 +2,7 @@
 
 **ReadLuma is a free, open-source PDF and EPUB reader for Windows with offline text-to-speech.** Listen with 28 English Kokoro voices, follow each word as it lights up, and pick up where you left off.
 
-[**Download for Windows x64**](https://github.com/antonbwxp-blip/ReadLuma/releases/latest/download/ReadLuma-Windows-x64.zip)  ·  [**Listen to voice samples**](https://antonbwxp-blip.github.io/ReadLuma/#listen)  ·  [Releases and checksums](https://github.com/antonbwxp-blip/ReadLuma/releases)  ·  [Report an issue](https://github.com/antonbwxp-blip/ReadLuma/issues)
+[**Install for Windows x64**](https://github.com/antonbwxp-blip/ReadLuma/releases/latest/download/ReadLuma-Setup-x64.exe)  ·  [Portable ZIP](https://github.com/antonbwxp-blip/ReadLuma/releases/latest/download/ReadLuma-Windows-x64.zip)  ·  [**Listen to voice samples**](https://antonbwxp-blip.github.io/ReadLuma/#listen)  ·  [Releases and checksums](https://github.com/antonbwxp-blip/ReadLuma/releases)  ·  [Report an issue](https://github.com/antonbwxp-blip/ReadLuma/issues)
 
 Click a word to start. Change narrator, expression and speed as you read. Switch between an adjustable reading layout and the original PDF. Save an article or pasted text as an EPUB. Narration runs locally after a one-time voice download. No account or API key is needed.
 
@@ -10,7 +10,11 @@ Click a word to start. Change narrator, expression and speed as you read. Switch
 
 ## Start reading
 
-Extract the **whole Windows ZIP** to a short path such as `D:\Books\ReadLuma`. Open **ReadLuma.exe**. Keep the app folder beside it. The build is unsigned and targets x64 Windows 10 and 11. The reader is about 104 MB compressed and 281 MB extracted. It includes the reading engine, fonts and English OCR. You can open PDFs and EPUBs offline on first launch. No extra software or account is required.
+**Recommended** — Run **ReadLuma-Setup-x64.exe**, choose a folder and select **Install**. Setup adds ReadLuma to your Start menu and the PDF **Open with** list for your Windows account. On the last screen choose **Set up PDFs** to go to Windows Settings. Select **.pdf**, choose **ReadLuma** and confirm. On Windows 10, look under **Choose default apps by file type**. You can also do this later from **⋯ → Default PDF reader**. Setup never selects a default for you.
+
+**Portable option** — Extract the entire Windows ZIP to a writable folder, then open **ReadLuma.exe**. Keep the app folder beside it. For an existing portable library, continue using the ZIP and keep the Data folder. Setup uses a separate folder and does not migrate a portable profile.
+
+Both downloads are unsigned and target x64 Windows 10 and 11. Windows may show a publisher warning. Compare the SHA-256 checksum with the release notes. You can open PDFs and EPUBs offline on first launch. No administrator rights, extra software or account are required. To update an installed copy, close ReadLuma and run the new installer. Uninstall from Windows Settings → Apps. The Data folder containing saved books, voices and reading progress stays in place.
 
 The first launch opens a short demonstration book on its first lesson. Click a word or press Space to hear it. Click the book icon at the upper left to open **Library**. Choose **Add book** for a file or **Paste a link** for an article. Search by title or author, sort by title or recency, or continue reading. The list includes all books you’ve opened and saved EPUBs from the Library folder. External books stay in their original location. If you move one, use **Add book** to locate it again. The list icon opens contents, bookmarks, search and recent books.
 
@@ -95,7 +99,9 @@ py -3.12 build.py
 py -3.12 tests.py build/ReadLuma
 ```
 
-The build downloads hash-verified dependencies and creates the Windows folder and ZIP under build. The build and default tests skip the speech model, voices and calibre. Run **py -3.12 tests.py build/ReadLuma --downloads** for the full integration test in a temporary profile. It downloads about 358 MB and exercises speech, voice changes and ebook conversion. The Windows workflow in GitHub Actions can be started manually to build and test a ZIP. Use a short checkout path. Release builds belong in GitHub Releases, outside Git history. See [third-party notices](NOTICES.md) for source and license information.
+The build downloads hash-verified dependencies and creates the Windows folder and ZIP under build. The build and default tests skip the speech model, voices and calibre. Run **py -3.12 tests.py build/ReadLuma --downloads** for the full integration test in a temporary profile. It downloads about 358 MB and exercises speech, voice changes and ebook conversion. The Windows workflow in GitHub Actions can be started manually to build and test a ZIP and installer. Use a short checkout path. Release builds belong in GitHub Releases, outside Git history. See [third-party notices](NOTICES.md) for source and license information.
+
+To build the installer locally after testing, use [Inno Setup 7.1.1](https://jrsoftware.org/inno-setup/downloads) and run `ISCC.exe installer\ReadLuma.iss` from the repository root. Use a fresh distribution that has never been opened. The installer script rejects a distribution containing user data.
 
 The original reader code is available under the [GNU AGPL v3 or later](LICENSE.txt). ReadLuma was inspired by [Abogen](https://github.com/denizsafak/abogen), developed independently of its desktop UI.
 

@@ -2,6 +2,7 @@
 
 ReadLuma code is distributed under the GNU Affero General Public License v3 or later. ReadLuma is independent of the following projects. Each retains its license. Keep upstream notices and the source build materials with distributions.
 
+- The Windows installer uses [Inno Setup](https://jrsoftware.org/inno-setup) by Jordan Russell and Martijn Laan. See the [Inno Setup license](https://github.com/jrsoftware/issrc/blob/is-7_1_1/license.txt).
 - Narrator portraits use [Notionists by Zoish](https://heyzoish.gumroad.com/l/notionists), [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/), generated with [DiceBear](https://www.dicebear.com/styles/notionists/). The portraits are fictional and stored locally. No avatar service is contacted at runtime.
 - [Abogen](https://github.com/denizsafak/abogen), MIT. Original inspiration for the narration and voice selection workflow. See ABOGEN-LICENSE.txt. No external Abogen installation is used.
 - [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) and [ONNX Community's Kokoro v1.0](https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/tree/1939ad2a8e416c0acfeecc08a694d14ef25f2231), Apache 2.0. The tokenizer is included. The quantized model and voice files are optional downloads. Their revision and hashes are in assets.json. ReadLuma exposes the existing duration output in memory for synchronization, leaving the downloaded files unchanged.
